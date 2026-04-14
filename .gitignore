@@ -1,0 +1,5 @@
+*.h5ad
+*.loom
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
